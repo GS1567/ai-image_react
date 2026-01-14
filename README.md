@@ -1,3 +1,8 @@
+## 👩‍💻 Maintained by GS1567
+
+This project is adapted from an open-source React AI Image Enhancer
+and customized by GS1567 for learning and experimentation.
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
